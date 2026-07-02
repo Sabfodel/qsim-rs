@@ -1,0 +1,20 @@
+[package]
+name = "qsim-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Sabri Aydın"]
+description = "A quantum circuit simulator built from first principles in Rust"
+license = "MIT"
+repository = "https://github.com/Sabfodel/qsim-rs"
+keywords = ["quantum", "simulator", "quantum-computing", "physics"]
+categories = ["science", "simulation"]
+
+[dependencies]
+num-complex = "0.4"
+rand = "0.8"
+
+[dev-dependencies]
+approx = "0.5"
+
+[profile.release]
+lto = true
